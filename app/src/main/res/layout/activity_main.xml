@@ -4,39 +4,73 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="horizontal"
+    android:orientation="vertical"
     tools:context=".MainActivity"
     android:padding="40dp"
     android:background="@drawable/background">
 
-        <ImageView
-            android:layout_width="80dp"
-            android:layout_height="80dp"
-            android:src="@drawable/alucard"/>
-
-        <LinearLayout
+        <RelativeLayout
             android:layout_width="match_parent"
             android:layout_height="80dp"
             android:gravity="center_vertical"
             android:orientation="vertical"
             android:layout_marginLeft="10dp"
-            android:background="#6b0f1a"
-            >
+            android:background="#6b0f1a" >
+                <ImageView
+                        android:layout_width="80dp"
+                        android:layout_height="80dp"
+                        android:src="@drawable/alucard"
+                        android:id="@+id/avatar"/>
 
                 <TextView
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="Adrian Stańczak"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@+id/avatar"
                     android:gravity="center"
-                    android:textColor="#dce0d9"/>
-
-                <TextView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
                     android:text="@Endxiu"
-                    android:gravity="center"
-                    android:textColor="#dce0d9"/>
+                    android:textColor="#dce0d9" 
+                    android:textSize="25dp"/>
+        </RelativeLayout>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:src="@drawable/alucardpost"
+            android:layout_marginTop="30dp"
+            android:scaleType="centerCrop" />
+        
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:layout_marginTop="3dp"
+            android:background="#31081f">
+
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#5D0928"
+                    android:textColor="#dce0d9"
+                    android:text="Lubię to"
+                    android:textSize="12dp"/>
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#5D0928"
+                    android:textColor="#dce0d9"
+                    android:text="Komentuj"
+                    android:textSize="12dp"/>
+                <Button
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:backgroundTint="#5D0928"
+                    android:textColor="#dce0d9"
+                    android:text="Udostępnij"
+                    android:textSize="11dp"/>
 
         </LinearLayout>
-
 </LinearLayout>
